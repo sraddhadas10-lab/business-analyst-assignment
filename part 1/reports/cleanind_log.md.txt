@@ -1,0 +1,19 @@
+Cleaning Log
+
+Changes Performed
+
+- Removed duplicate records
+- Removed leading and trailing spaces
+- Removed extra spaces
+- Standardized capitalization
+- Cleaned customer names
+- Cleaned segment values
+- Cleaned region values
+- Cleaned state values
+- Cleaned city values
+- Cleaned category values
+- Cleaned sub_category values
+- Cleaned ship_mode values
+- Cleaned payment_status values
+- Cleaned order_status values
+- Added calculated columns
